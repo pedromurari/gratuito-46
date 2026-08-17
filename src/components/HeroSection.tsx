@@ -259,7 +259,7 @@ const HeroSection = () => {
             TURMA #46
           </p>
           <p className="text-lg md:text-xl font-semibold text-foreground">
-            25, 26 E 27 DE AGOSTO
+            29, 30 DE SETEMBRO E 01 DE OUTUBRO
           </p>
           <p className="text-md md:text-lg text-accent font-medium">
             AO VIVO NO YOUTUBE ÀS 20 HORAS
