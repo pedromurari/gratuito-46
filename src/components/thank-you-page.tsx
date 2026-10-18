@@ -20,7 +20,7 @@ export function ThankYouPage() {
     }
   }, []);
 
-  const whatsappLink = "https://chat.whatsapp.com/PENDENTE_GRUPO_VIP_46";
+  const whatsappLink = "https://chat.whatsapp.com/C3gXAdU2qh5DtG9jH674pk";
 
   return (
     <div className="min-h-screen bg-background">
@@ -32,7 +32,7 @@ export function ThankYouPage() {
             🎉 <span className="text-primary">Parabéns{primeiroNome ? `, ${primeiroNome}` : ""}</span> pelo seu <span className="text-primary">cadastro!</span>
           </h1>
           <p className="text-xl md:text-2xl text-muted-foreground max-w-4xl mx-auto leading-relaxed">
-            Você garantiu sua vaga no nosso <span className="text-primary font-semibold">Curso Gratuito!</span> O evento será nos dias <span className="text-primary font-semibold">13, 14 e 15 de Outubro.</span>
+            Você garantiu sua vaga no nosso <span className="text-primary font-semibold">Curso Gratuito!</span> O evento será nos dias <span className="text-primary font-semibold">20, 21 e 22 de Outubro.</span>
           </p>
         </div>
 
@@ -85,8 +85,17 @@ export function ThankYouPage() {
 
           <InfoCard
             icon={<FileText className="w-16 h-16 text-warning" />}
-            title="Enviamos o E-book no seu WhatsApp"
-            description="Baixe o conteúdo enviado e já comece a estudar antes do curso começar."
+            title="Seu E-book já está liberado"
+            description="Baixe o e-book Desenvolvimento da Personalidade e já comece a estudar antes do curso começar."
+            button={
+              <CTAButton
+                href="https://drive.google.com/file/d/1Wk04rk8msKuEV5loMZa8Iilpowsn3BKq/view?usp=sharing"
+                size="default"
+                className="w-full"
+              >
+                📘 Baixar meu E-book
+              </CTAButton>
+            }
           />
         </div>
 

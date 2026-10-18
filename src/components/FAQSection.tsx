@@ -27,7 +27,7 @@ const FAQSection = () => {
     },
     {
       question: "Quanto tempo dura o curso?",
-      answer: "O curso acontece em 3 dias consecutivos (13, 14 e 15 de outubro), sempre às 20h. Cada aula tem duração aproximada de 2 horas, totalizando cerca de 6 horas de conteúdo exclusivo."
+      answer: "O curso acontece em 3 dias consecutivos (20, 21 e 22 de outubro), sempre às 20h. Cada aula tem duração aproximada de 2 horas, totalizando cerca de 6 horas de conteúdo exclusivo."
     }
   ];
 
